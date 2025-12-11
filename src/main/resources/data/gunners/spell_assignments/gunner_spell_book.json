@@ -1,0 +1,12 @@
+{
+  "content": "MAGIC",
+  "is_proxy": false,
+  "pool": "gunners:gunner",
+  "max_spell_count": 4,
+  "spell_ids": [
+    "gunners:pistol",
+    "gunners:shotgun",
+    "gunners:sniper_rifle",
+    "gunners:balrog_gun"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": {
+    "translate": "spell.gunners.sniper_rifle"
+  },
+  "school": "PHYSICAL_RANGED",
+  "range": 8,
+  "learn": {
+    "tier": 4
+  },
+  "cast": {
+    "duration": 0.0
+  },
+  "release": {
+    "target": {
+      "type": "SELF"
+    }
+  },
+  "impact": [
+    {
+      "action": {
+        "type": "DAMAGE",
+        "damage": {
+          "base": 0.0,
+          "spell_power_coefficient": 0.0,
+          "knockback": 0.0
+        }
+      }
+    }
+  ],
+  "icon": {
+    "texture": "gunners:spell/sniper_rifle"
+  },
+  "cost": {
+    "cooldown_duration": 0.0
+  }
+}

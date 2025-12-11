@@ -1,0 +1,50 @@
+{
+  "hwg.pistol": {
+    "category": "player",
+    "sounds": [
+      { "name": "gunners:pistol", "volume": 1.0, "pitch": 1.0 }
+    ]
+  },
+  "hwg.pistolreload": {
+    "category": "player",
+    "sounds": [
+      { "name": "gunners:pistolreload", "volume": 1.0, "pitch": 1.0 }
+    ]
+  },
+  "hwg.shotgun": {
+    "category": "player",
+    "sounds": [
+      { "name": "gunners:shotgun", "volume": 1.0, "pitch": 1.0 }
+    ]
+  },
+  "hwg.shotgunreload": {
+    "category": "player",
+    "sounds": [
+      { "name": "gunners:shotgunreload", "volume": 1.0, "pitch": 1.0 }
+    ]
+  },
+  "hwg.sniper": {
+    "category": "player",
+    "sounds": [
+      { "name": "gunners:sniper", "volume": 1.0, "pitch": 1.0 }
+    ]
+  },
+  "hwg.sniperreload": {
+    "category": "player",
+    "sounds": [
+      { "name": "gunners:sniperreload", "volume": 1.0, "pitch": 1.0 }
+    ]
+  },
+  "hwg.balrog": {
+    "category": "player",
+    "sounds": [
+      { "name": "gunners:balrog", "volume": 1.0, "pitch": 1.0 }
+    ]
+  },
+  "hwg.balrogreload": {
+    "category": "player",
+    "sounds": [
+      { "name": "gunners:balrogreload", "volume": 1.0, "pitch": 1.0 }
+    ]
+  }
+}
