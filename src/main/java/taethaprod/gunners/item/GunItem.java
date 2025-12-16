@@ -200,9 +200,6 @@ public class GunItem extends Item implements GeoItem, SpellCasterItemStack {
         boolean played = nbt.getBoolean("gunners_pullout_played");
         if (selected) {
             // Force-stop vanilla/BetterCombat hand swing so our firing animation isn't overridden
-            player.handSwinging = false;
-            player.handSwingProgress = 0.0f;
-            player.lastHandSwingProgress = 0.0f;
             if (!played) {
                 triggerAnim(player, stack, "pullout");
                 nbt.putBoolean("gunners_pullout_played", true);

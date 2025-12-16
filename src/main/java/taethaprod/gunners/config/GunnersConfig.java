@@ -15,12 +15,11 @@ import java.nio.file.Path;
  */
 public class GunnersConfig {
     public Guns guns = new Guns();
+    public Anchor anchor = new Anchor();
 
     public static class Guns {
         public Gun pistol = new Gun(4.0f, 60, 5);
-        public Gun shotgun = new Gun(3.0f, 5, 4);
         public Gun sniper = new Gun(8.0f, 5, 1);
-        public Gun balrog = new Gun(5.0f, 5, 6);
     }
 
     public static class Gun {
@@ -36,6 +35,12 @@ public class GunnersConfig {
 
         // for gson
         public Gun() {}
+    }
+
+    public static class Anchor {
+        public int mainCooldownSeconds = 60;
+        public int teleportCooldownSeconds = 15;
+        public int lifetimeSeconds = 30;
     }
 
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();

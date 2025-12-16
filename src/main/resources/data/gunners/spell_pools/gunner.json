@@ -1,9 +1,9 @@
 {
   "spell_ids": [
     "gunners:pistol",
-    "gunners:shotgun",
-    "gunners:sniper_rifle",
-    "gunners:balrog_gun"
+    "gunners:anchor",
+    "gunners:anchor_teleport",
+    "gunners:sniper_rifle"
   ],
   "craftable": true
 }

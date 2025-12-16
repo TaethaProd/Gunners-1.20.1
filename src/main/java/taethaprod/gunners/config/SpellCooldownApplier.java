@@ -14,9 +14,9 @@ import java.util.Map;
  */
 public class SpellCooldownApplier {
     private static final Identifier PISTOL = new Identifier("gunners", "pistol");
-    private static final Identifier SHOTGUN = new Identifier("gunners", "shotgun");
     private static final Identifier SNIPER = new Identifier("gunners", "sniper_rifle");
-    private static final Identifier BALROG = new Identifier("gunners", "balrog_gun");
+    private static final Identifier ANCHOR = new Identifier("gunners", "anchor");
+    private static final Identifier ANCHOR_TELEPORT = new Identifier("gunners", "anchor_teleport");
 
     public static void applyServer() {
         Map<Identifier, ?> spells = getRegistryMap();
@@ -45,9 +45,10 @@ public class SpellCooldownApplier {
     private static void applyInternal(Map<Identifier, ?> spells) {
         var cfg = GunnersConfig.INSTANCE.guns;
         setCooldown(spells, PISTOL, cfg.pistol.spellCooldownSeconds);
-        setCooldown(spells, SHOTGUN, cfg.shotgun.spellCooldownSeconds);
         setCooldown(spells, SNIPER, cfg.sniper.spellCooldownSeconds);
-        setCooldown(spells, BALROG, cfg.balrog.spellCooldownSeconds);
+        var anchor = GunnersConfig.INSTANCE.anchor;
+        setCooldown(spells, ANCHOR, anchor.mainCooldownSeconds);
+        setCooldown(spells, ANCHOR_TELEPORT, anchor.teleportCooldownSeconds);
     }
 
     private static void setCooldown(Map<Identifier, ?> spells, Identifier id, int seconds) {

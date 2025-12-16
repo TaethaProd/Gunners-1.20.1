@@ -1,9 +1,12 @@
 {
   "name": {
-    "translate": "spell.gunners.balrog_gun"
+    "translate": "spell.gunners.anchor_teleport"
+  },
+  "description": {
+    "translate": "spell.gunners.anchor_teleport.description"
   },
   "school": "PHYSICAL_RANGED",
-  "range": 8,
+  "range": 25,
   "learn": {
     "tier": 3
   },
@@ -27,9 +30,6 @@
       }
     }
   ],
-  "icon": {
-    "texture": "gunners:spell/balrog_gun"
-  },
   "cost": {
     "cooldown_duration": 0.0
   }

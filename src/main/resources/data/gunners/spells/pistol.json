@@ -2,6 +2,9 @@
   "name": {
     "translate": "spell.gunners.pistol"
   },
+  "description": {
+    "translate": "spell.gunners.pistol.description"
+  },
   "school": "PHYSICAL_RANGED",
   "range": 8,
   "learn": {

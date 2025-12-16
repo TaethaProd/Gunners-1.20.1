@@ -1,11 +1,14 @@
 {
   "name": {
-    "translate": "spell.gunners.shotgun"
+    "translate": "spell.gunners.anchor"
+  },
+  "description": {
+    "translate": "spell.gunners.anchor.description"
   },
   "school": "PHYSICAL_RANGED",
   "range": 8,
   "learn": {
-    "tier": 2
+    "tier": 3
   },
   "cast": {
     "duration": 0.0
@@ -27,9 +30,6 @@
       }
     }
   ],
-  "icon": {
-    "texture": "gunners:spell/shotgun"
-  },
   "cost": {
     "cooldown_duration": 0.0
   }

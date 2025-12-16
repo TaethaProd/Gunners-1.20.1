@@ -3,9 +3,10 @@
   "minVersion": "0.8",
   "package": "taethaprod.gunners.mixin",
   "compatibilityLevel": "JAVA_17",
+  "refmap": "gunners-refmap.json",
   "mixins": [
     "PlayerEntityDropMixin",
-    "PlayerEntitySwingMixin"
+    "LivingEntitySwingMixin"
   ],
   "injectors": {
     "defaultRequire": 1

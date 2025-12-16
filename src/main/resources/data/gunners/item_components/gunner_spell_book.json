@@ -1,0 +1,8 @@
+{
+  "spell_engine:spell_container": {
+    "content": "MAGIC",
+    "is_proxy": false,
+    "max_spell_count": 4,
+    "pool": "gunners:gunner"
+  }
+}

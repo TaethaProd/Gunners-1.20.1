@@ -4,12 +4,18 @@
   "item.gunners.shotgun": "Shotgun",
   "item.gunners.sniper_rifle": "Sniper Rifle",
   "item.gunners.balrog_gun": "Balrog Gun",
+  "item.gunners.anchor": "Anchor",
+  "spell.gunners.anchor.name": "Anchor",
+  "spell.gunners.anchor_teleport.name": "Anchor Teleport",
+  "spell.gunners.anchor": "Anchor",
+  "message.gunners.anchor_required": "You need an anchor placed to teleport",
   "spell.gunners.pistol.name": "Pistol",
-  "spell.gunners.shotgun.name": "Shotgun",
   "spell.gunners.sniper_rifle.name": "Sniper Rifle",
-  "spell.gunners.balrog_gun.name": "Balrog Gun",
   "spell.gunners.pistol": "Pistol",
-  "spell.gunners.shotgun": "Shotgun",
   "spell.gunners.sniper_rifle": "Sniper Rifle",
-  "spell.gunners.balrog_gun": "Balrog Gun"
+  "spell.gunners.pistol.description": "Materializes a pistol. Magazine holds 5 rounds.",
+  "spell.gunners.sniper_rifle.description": "Materializes a powerful rifle. Aim carefully - you only have one shot.",
+  "spell.gunners.anchor.description": "Place an anchor that slows nearby foes in a small radius. The anchor can be destroyed.",
+  "spell.gunners.anchor_teleport.description": "Teleport to your active anchor.",
+  "message.gunners.anchor_too_far": "You are too far from your anchor"
 }

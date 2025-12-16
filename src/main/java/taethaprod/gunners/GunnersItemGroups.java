@@ -16,9 +16,9 @@ public class GunnersItemGroups {
                     .entries((ctx, entries) -> {
                         entries.add(GunnersItems.GUNNER_SPELL_BOOK);
                         entries.add(taethaprod.gunners.registry.GunnersGunItems.PISTOL);
-                        entries.add(taethaprod.gunners.registry.GunnersGunItems.SHOTGUN);
                         entries.add(taethaprod.gunners.registry.GunnersGunItems.SNIPER);
                         entries.add(taethaprod.gunners.registry.GunnersGunItems.BALROG);
+                        entries.add(GunnersItems.ANCHOR);
                     })
                     .build()
     );
